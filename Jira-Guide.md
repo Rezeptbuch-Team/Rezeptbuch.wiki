@@ -6,7 +6,7 @@
 5. Select the added Issue
 6. Add a description (if "User Story": Also add acceptance Criteria)
 7. Set responsible person under "Assignee"
-8. Estimate needed time and enter in "Original Estimate"
+8. Estimate story points and enter in "Story point estimate"
 9. Select the fitting Epic und "Parent"
 (10. Add subtasks under "Add a child issue" (Button at the top))
 
